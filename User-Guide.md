@@ -104,6 +104,7 @@ Please, ensure that you are editing index.html under the /<landing zone installa
 Please, check out a section about the user interface above.
 
 Otherwise, the browser storage won’t be encrypted, which is a potential security vulnerability. If the GitHub token won’t be populated, the auto verification of the pull request won’t work. On the other hand, you’ll skip verification by disabling this functionality:
+
 ![Screenshot 2022-08-29 at 2 53 37 PM](https://github.com/ollionorg/gcifi-lz/assets/1748304/6919f821-3a0d-4a4a-8f8f-a30c6ccfa898)
 
 ## Possible issues with the terraform scripts
