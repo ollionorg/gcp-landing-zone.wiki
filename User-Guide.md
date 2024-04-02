@@ -20,7 +20,7 @@ This guide is written for a Dev(Sec)Ops engineer who will be performing an insta
 
 # Repository Hierarchy
 To maintain organization and facilitate navigation, this repository is structured as follows:
-`
+```
 repo:
 |- 0-bootstrap
    |- <terraform_code>
@@ -42,7 +42,7 @@ repo:
 |- modules
    |- <terraform_module_folder_1>
    |- <terraform_module_folder_2>
-`
+```
 
 # Operational Manual
 
