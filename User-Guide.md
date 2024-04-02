@@ -7,8 +7,11 @@ This user guide provides a detailed overview of the process of creating an AWS l
 This guide is written for a Dev(Sec)Ops engineer who will be performing an installation and maintenance of the landing zone.  The guide may also be useful for Business Security and Compliance users who are seeking to understand how the Landing Zone adds to their overall compliance posture.
 
 # Assumption
+* The client operates in a highly regulated industry
 
 # Terminology
+* The deployer - the engineer deploying the landing zone using this user guide
+* The approver - somebody with an authority to approve requested action
 
 # Prerequisites
 
