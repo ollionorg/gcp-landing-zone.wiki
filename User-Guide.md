@@ -107,20 +107,19 @@ Please, spend some time in writing a good problem statement and clear title. The
 
 # Point of contact
 * Ramneek Khurana, Google Singapore, Customer Success Engineer
-* Yang Kai Loo, Google Singapore, Customer Solutions Consultant Intern
-* Brendon Byrne, CloudCover, Head of Solution Architecture
-* Aditya Khowala, CloudCover, DevSecOps Engineer
-* Alexander Makarov, CloudCover, Senior Solution Architect
-* Aman Singh, CloudCover, DevOps Engineer
-* Fahad Khan, CloudCover, DevOps Engineer 
-* Kishor Dhenge, CloudCover, Associate Project Manager kishor@cldcvr.com
-* Vimal Malinc, CloudCover, UI/UX Designer
-* Sachi Dubey, CloudCover, Project Manager
-* Sanket Nadkarni, CloudCover, DevOps Engineer
-* Sachin Ghait, CloudCover, Senior Software Developer
-* Tridev Chawda, CloudCover, Lead DevOps Engineer
-* Varun Chandak, CloudCover, Lead DevOps Engineer
-* Vivek Yadav, CloudCover, Software Developer
+* Yang Kai Loo, Ollion, Customer Solutions Consultant Intern
+* Brendon Byrne, Ollion, Head of Solution Architecture
+* Aditya Khowala, Ollion, DevSecOps Engineer
+* Alexander Makarov, Ollion, Technical Product Owner
+* Aman Singh, Ollion, DevOps Engineer
+* Fahad Khan, Ollion, DevOps Engineer 
+* Kishor Dhenge, Ollion, Associate Project Manager
+* Sachi Dubey, Ollion, Project Manager
+* Sanket Nadkarni, Ollion, DevOps Engineer
+* Sachin Ghait, Ollion, Senior Software Developer
+* Tridev Chawda, Ollion, Lead DevOps Engineer
+* Varun Chandak, Ollion, Lead DevOps Engineer
+* Vivek Yadav, Ollion, Software Developer
 
 # References
 * [GCP Enterprise foundations blueprint](https://cloud.google.com/architecture/security-foundations)
