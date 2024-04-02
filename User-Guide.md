@@ -106,6 +106,21 @@ To report a bug, please [create an issue](https://github.com/cldcvr/gcifi-lz/iss
 Please, spend some time in writing a good problem statement and clear title. The well written description will drastically increase chance for the issue to be picked and fixed. Here is a [good article](https://medium.com/nyc-planning-digital/writing-a-proper-github-issue-97427d62a20f) on how to write a good GitHub issue.
 
 # Point of contact
+* Ramneek Khurana, Google Singapore, Customer Success Engineer
+* Yang Kai Loo, Google Singapore, Customer Solutions Consultant Intern
+* Brendon Byrne, CloudCover, Head of Solution Architecture
+* Aditya Khowala, CloudCover, DevSecOps Engineer
+* Alexander Makarov, CloudCover, Senior Solution Architect
+* Aman Singh, CloudCover, DevOps Engineer
+* Fahad Khan, CloudCover, DevOps Engineer 
+* Kishor Dhenge, CloudCover, Associate Project Manager kishor@cldcvr.com
+* Vimal Malinc, CloudCover, UI/UX Designer
+* Sachi Dubey, CloudCover, Project Manager
+* Sanket Nadkarni, CloudCover, DevOps Engineer
+* Sachin Ghait, CloudCover, Senior Software Developer
+* Tridev Chawda, CloudCover, Lead DevOps Engineer
+* Varun Chandak, CloudCover, Lead DevOps Engineer
+* Vivek Yadav, CloudCover, Software Developer
 
 # References
 * [GCP Enterprise foundations blueprint](https://cloud.google.com/architecture/security-foundations)
