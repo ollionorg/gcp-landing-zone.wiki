@@ -99,6 +99,8 @@ The detailed breakdown estimate:
 
 *Please, take a note that the estimation cost of running sample Bank of Anthos application is about $591 a month.
 
+> **_NOTE:_** Please, take note that the above breakdown is given for indicative purposes.
+
 Also, please take note that the cost of the Landing Zone has been estimated through the [Infracost](https://www.infracost.io/) and we do not warrant its accuracy.
 
 ## How compliant your landing zone to well-known best practices?
