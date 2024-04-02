@@ -100,6 +100,10 @@ Please, describe the problem clearly and send an email to [lzhelp@ollion.com](ma
 There is no known bug so far, but you’ll be able to raise a bug in our public repository.
 
 # How to report a bug?
+To report a bug, please [create an issue](https://github.com/cldcvr/gcifi-lz/issues) in GitHub repository. Depends on the bug type, please use appropriate label:
+![Screenshot 2022-09-02 at 1 40 42 PM (1)](https://github.com/ollionorg/gcifi-lz/assets/1748304/7293fa67-a4db-4285-8feb-1229228cdcd4)
+
+Please, spend some time in writing a good problem statement and clear title. The well written description will drastically increase chance for the issue to be picked and fixed. Here is a [good article](https://medium.com/nyc-planning-digital/writing-a-proper-github-issue-97427d62a20f) on how to write a good GitHub issue.
 
 # Point of contact
 
