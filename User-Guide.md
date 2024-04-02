@@ -79,8 +79,31 @@ repo:
 # FAQ
 
 ## How much does it costs to run the landing zone per month?
+It’s a very difficult question as the final prices will vary significantly based on number of applications you deploy and associate with it, on a geographical region where the landing zone deployed, on your resources consumption any many more.
+
+Thus, to give a rough understanding for the final user on the cost of the Landing Zone, our team has decided to deploy a standard set of landing zone services without taking into account the final cost of the user’s application.
+
+To conclude, if the landing zone will be deployed “as is“, the final cost estimate is **USD 837** per month.
+
+The detailed breakdown estimate:
+| N    | Stage | Monthly Cost (USD) |
+| -------- | ------- |
+| 0    | Bootstrap   | 0.06 |
+| 1    | Organisation    | 0 |
+| 2    | Environments   | 0 |
+| 3    | Networking                    | 0 |
+| 4    | Projects                      | 0 |
+| 5    | Application Infrastructure    | 0 |
+| 6    | Kubernetes Config Controller  | 0 |
+|      | Total                         | 0 |
+
+
+*Please, take a note that the estimation cost of running sample Bank of Anthos application is about $591 a month.
+
+Also, please take note that the cost of the Landing Zone has been estimated through the [Infracost](https://www.infracost.io/) and we do not warrant its accuracy.
 
 ## How compliant your landing zone to well-known best practices?
+
 
 ## I’m stuck during the installation! How can help me?
 Don’t worry, we are always ready to lend you a hand! Send us an email at [lzhelp@ollion.com](mailto:lzhelp@ollion.com) with your problem and our support team will reach out to you shortly.
@@ -92,6 +115,7 @@ Obviously! If you would like to fix the landing zone your self, please submit a 
 The system has a set of connectors for the other VCS system, but an additional configuration has to be made.
 
 ## What's a lead time to deploy the landing zone to my account?
+
 
 # Troubleshooting
 
@@ -116,7 +140,8 @@ Otherwise, the browser storage won’t be encrypted, which is a potential securi
 ## Possible issues with the Kubernetes Config Controller
 At the last stage of LZ deployment, deployment of the Security Command Center (SCC) stage might fail in spinning up the Kubernetes Config Controller (KCC) cluster with the error  2 resources failed but this automatically gets fixed within 4 minutes. This happens due to GCP policy binding as policy binding takes 3-4 minutes to be in act, that’s why sometimes we may face this issue.            
 
-If none of the above helped, please describe the problem clearly and send an email to [lzhelp@ollion.com](mailto:lzhelp@ollion.com).
+
+If none of the above helped, please describe the problem clearly and send an email to **[lzhelp@ollion.com](mailto:lzhelp@ollion.com)**.
 
 # Known Bugs
 There is no known bug so far, but you’ll be able to raise a bug in our public repository.
