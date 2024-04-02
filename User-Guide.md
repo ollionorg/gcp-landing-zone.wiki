@@ -1,7 +1,7 @@
 # Purpose
 This user guide provides a detailed overview of the process of creating an AWS landing zone. It helps in understanding the steps required to deploy the AWS landing zone as per the below functional architecture.
 
-
+![Landing Zone v2 - Reference Architecture - v2 Functional](https://github.com/ollionorg/gcifi-lz/assets/1748304/8328619f-b8ce-4430-bac2-c54de19d381a)
 
 # Intended users
 This guide is written for a Dev(Sec)Ops engineer who will be performing an installation and maintenance of the landing zone.  The guide may also be useful for Business Security and Compliance users who are seeking to understand how the Landing Zone adds to their overall compliance posture.
