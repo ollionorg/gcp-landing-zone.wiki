@@ -89,7 +89,13 @@ The detailed breakdown estimate:
 | N    | Stage | Monthly Cost (USD) |
 | :-------- | :------- | :------- |
 | 0    | Bootstrap   | 0.06 |
-
+| 1    | Organisation   | 0.06 |
+| 2    | Environments   | 0.06 |
+| 3    | Networking   | 0.06 |
+| 4    | Projects   | 0.06 |
+| 5    | Application Infrastructure   | 0.06 |
+| 6    | Kubernetes Config Controller   | 0.06 |
+|      | **Total**   | 246 |
 
 
 *Please, take a note that the estimation cost of running sample Bank of Anthos application is about $591 a month.
