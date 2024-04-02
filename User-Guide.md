@@ -31,7 +31,17 @@ This guide is written for a Dev(Sec)Ops engineer who will be performing an insta
 
 For a detailed setup, refer to the [organization bootstrap module documentation](https://github.com/terraform-google-modules/terraform-google-bootstrap).
 
+# Change Log
+
 # Getting Started
+The installation part consists of seven stages:
+Bootstrap
+1. Organisation setup
+2. Environment setup
+3. Network setup
+4. Project setup
+5. Application setup
+6. Continuous compliance setup
 
 # Repository Hierarchy
 To maintain organization and facilitate navigation, this repository is structured as follows:
