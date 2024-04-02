@@ -17,10 +17,19 @@ This guide is written for a Dev(Sec)Ops engineer who will be performing an insta
 
 ## Software
 * [Google Cloud SDK v319.0.0 or later](https://cloud.google.com/sdk/docs/install)
-* Terraform v1.0.9 or later
+* [Terraform v1.0.9 or later](https://developer.hashicorp.com/terraform/install)
 * Project Access
 
+> **_NOTE:_** Consistency in Terraform version is crucial to avoid state lock errors
+
 ## GCP Infrastructure
+* [Google Cloud Organization](https://cloud.google.com/resource-manager/docs/creating-managing-organization)
+* [Billing](https://cloud.google.com/billing/docs/how-to/manage-billing-account). Remember to note **billing ID** and **increase the quota for associating projects to 50**.
+* Authentication
+* Permissions
+* Service Accounts. Ensure GitHub Actions and Cloud Build service accounts are added to the group_org_admins.
+
+For a detailed setup, refer to the [organization bootstrap module documentation](https://github.com/terraform-google-modules/terraform-google-bootstrap).
 
 # Getting Started
 
