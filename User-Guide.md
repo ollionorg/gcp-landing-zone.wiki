@@ -96,10 +96,19 @@ The system has a set of connectors for the other VCS system, but an additional c
 # Troubleshooting
 
 ## Possible issues with the User Interface
+Please, ensure that you are editing index.html under the /<landing zone installation directory>/frontend/dist/index.html directory. In addition, please ensure that you are editing token values:
+```
+<meta property="VUE_APP_GIT_TOKEN" content="paste token here" /> 
+<meta property="VUE_APP_SECRETKEY" content="paste token here"/>
+```
+Please, check out a section about the user interface above.
+
+Otherwise, the browser storage won’t be encrypted, which is a potential security vulnerability. If the GitHub token won’t be populated, the auto verification of the pull request won’t work. On the other hand, you’ll skip verification by disabling this functionality:
+![Screenshot 2022-08-29 at 2 53 37 PM](https://github.com/ollionorg/gcifi-lz/assets/1748304/6919f821-3a0d-4a4a-8f8f-a30c6ccfa898)
 
 ## Possible issues with the terraform scripts
 * **The terraform plan successfully completes, but the terraform apply fails during the installation.** This might happen due to incomplete pre-requisites and to fix the issues ensure all the pre-requisites are completed properly. If the issue still persists, please take a look at the CloudBuild logs for the deployment of that particular stage.
-* **Wrapper Script execution fails due to older .terraform folder present that differs with the definitions in .terraform.lock.hcl file. ** This might happen due to an earlier installation, to fix this please remove the older .terraform folder from the particular stage where it has occurred.
+* **Wrapper Script execution fails due to older .terraform folder present that differs with the definitions in .terraform.lock.hcl file.** This might happen due to an earlier installation, to fix this please remove the older .terraform folder from the particular stage where it has occurred.
 * **Contact details in the UI variables page.** There are two fields for contact details, one for the primary email and another for the secondary email. The values of these fields should be different. 
 * **Enabling APIs takes time.** At several stages in the LZ multiple API services from the GCP are enabled, and it takes several minutes before the API is actually enabled, however the terraform apply might fail even when the terraform plan successfully completes.
 
