@@ -96,6 +96,7 @@ The detailed breakdown estimate:
 | 5    | Application Infrastructure   | Depends on the client's workload* |
 | 6    | Kubernetes Config Controller   | 244 |
 |      | **Total**   | **246** |
+
 *Please, take a note that the estimation cost of running sample Bank of Anthos application is about $591 a month.
 
 Also, please take note that the cost of the Landing Zone has been estimated through the [Infracost](https://www.infracost.io/) and we do not warrant its accuracy.
