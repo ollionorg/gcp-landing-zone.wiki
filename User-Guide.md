@@ -87,15 +87,9 @@ To conclude, if the landing zone will be deployed “as is“, the final cost es
 
 The detailed breakdown estimate:
 | N    | Stage | Monthly Cost (USD) |
-| -------- | ------- |
+| :-------- | :------- | :------- |
 | 0    | Bootstrap   | 0.06 |
-| 1    | Organisation    | 0 |
-| 2    | Environments   | 0 |
-| 3    | Networking                    | 0 |
-| 4    | Projects                      | 0 |
-| 5    | Application Infrastructure    | 0 |
-| 6    | Kubernetes Config Controller  | 0 |
-|      | Total                         | 0 |
+
 
 
 *Please, take a note that the estimation cost of running sample Bank of Anthos application is about $591 a month.
