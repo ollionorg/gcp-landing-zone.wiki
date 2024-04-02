@@ -94,7 +94,19 @@ The system has a set of connectors for the other VCS system, but an additional c
 ## What's a lead time to deploy the landing zone to my account?
 
 # Troubleshooting
-Please, describe the problem clearly and send an email to [lzhelp@ollion.com](mailto:lzhelp@ollion.com).
+
+## Possible issues with the User Interface
+
+## Possible issues with the terraform scripts
+* **The terraform plan successfully completes, but the terraform apply fails during the installation.** This might happen due to incomplete pre-requisites and to fix the issues ensure all the pre-requisites are completed properly. If the issue still persists, please take a look at the CloudBuild logs for the deployment of that particular stage.
+* **Wrapper Script execution fails due to older .terraform folder present that differs with the definitions in .terraform.lock.hcl file. ** This might happen due to an earlier installation, to fix this please remove the older .terraform folder from the particular stage where it has occurred.
+* **Contact details in the UI variables page.** There are two fields for contact details, one for the primary email and another for the secondary email. The values of these fields should be different. 
+* **Enabling APIs takes time.** At several stages in the LZ multiple API services from the GCP are enabled, and it takes several minutes before the API is actually enabled, however the terraform apply might fail even when the terraform plan successfully completes.
+
+## Possible issues with the Kubernetes Config Controller
+At the last stage of LZ deployment, deployment of the Security Command Center (SCC) stage might fail in spinning up the Kubernetes Config Controller (KCC) cluster with the error  2 resources failed but this automatically gets fixed within 4 minutes. This happens due to GCP policy binding as policy binding takes 3-4 minutes to be in act, that’s why sometimes we may face this issue.            
+
+If none of the above helped, please describe the problem clearly and send an email to [lzhelp@ollion.com](mailto:lzhelp@ollion.com).
 
 # Known Bugs
 There is no known bug so far, but you’ll be able to raise a bug in our public repository.
