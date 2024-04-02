@@ -14,3 +14,42 @@
 ## GCP Infrastructure
 
 # Getting Started
+
+# Repository Hierarchy
+
+# Operational Manual
+
+## How can I modify different Landing Zone compartments?
+
+
+## How can I deploy my workload into the Landing Zone?
+
+# FAQ
+
+## How much does it costs to run the landing zone per month?
+
+## How compliant your landing zone to well-known best practices?
+
+## I’m stuck during the installation! How can help me?
+Don’t worry, we are always ready to lend you a hand! Send us an email at [lzhelp@ollion.com](mailto:lzhelp@ollion.com) with your problem and our support team will reach out to you shortly.
+
+## I spot a major bug! How can advice me on this?
+Obviously! If you would like to fix the landing zone your self, please submit a pull request into the landing zone repository. Otherwise, please email to the [lzadmin@ollion.com](mailto:lzadmin@ollion.com) with the detailed problem description.
+
+## Is it necessary to use GitHub as a VCS?
+The system has a set of connectors for the other VCS system, but an additional configuration has to be made.
+
+## What's a lead time to deploy the landing zone to my account?
+
+# Troubleshooting
+Please, describe the problem clearly and send an email to [lzhelp@ollion.com](mailto:lzhelp@ollion.com).
+
+# Known Bugs
+There is no known bug so far, but you’ll be able to raise a bug in our public repository.
+
+# How to report a bug?
+
+# Point of contact
+
+# References
+* [GCP Enterprise foundations blueprint](https://cloud.google.com/architecture/security-foundations)
