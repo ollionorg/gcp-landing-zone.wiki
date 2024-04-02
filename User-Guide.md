@@ -19,6 +19,30 @@ This guide is written for a Dev(Sec)Ops engineer who will be performing an insta
 # Getting Started
 
 # Repository Hierarchy
+To maintain organization and facilitate navigation, this repository is structured as follows:
+`
+repo:
+|- 0-bootstrap
+   |- <terraform_code>
+|- 1-org
+   |- <terraform_code>
+|- 2-env
+   |- <terraform_code>
+|- 3-networks
+   |- <terraform_code>
+|- 4-projects
+   |- <terraform_code>
+|- 5-app-infra
+   |- <terraform_code>
+|- 6-anthos
+   |- <application_manifests>   
+|- kcc
+   |- <terraform_code>
+   |- <resource_manifests>
+|- modules
+   |- <terraform_module_folder_1>
+   |- <terraform_module_folder_2>
+`
 
 # Operational Manual
 
