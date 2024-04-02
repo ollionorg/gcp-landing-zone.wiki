@@ -16,7 +16,7 @@ This guide is written for a Dev(Sec)Ops engineer who will be performing an insta
 # Prerequisites
 
 ## Software
-* (Google Cloud SDK v319.0.0 or later)[https://cloud.google.com/sdk/docs/install]
+* [Google Cloud SDK v319.0.0 or later](https://cloud.google.com/sdk/docs/install)
 * Terraform v1.0.9 or later
 * Project Access
 
