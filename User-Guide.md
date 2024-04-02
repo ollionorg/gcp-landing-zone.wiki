@@ -1,1 +1,16 @@
-Welcome to the gcifi-lz wiki!
+# Purpose
+
+
+# Intended users
+
+# Assumption
+
+# Terminology
+
+# Prerequisites
+
+## Software
+
+## GCP Infrastructure
+
+# Getting Started
