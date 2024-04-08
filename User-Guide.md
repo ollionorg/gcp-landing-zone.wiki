@@ -35,13 +35,13 @@ For a detailed setup, refer to the [organization bootstrap module documentation]
 
 # Getting Started
 The installation part consists of seven stages:
-Bootstrap
-1. Organisation setup
-2. Environment setup
-3. Network setup
-4. Project setup
-5. Application setup
-6. Continuous compliance setup
+1. Bootstrap
+2. Organisation setup
+3. Environment setup
+4. Network setup
+5. Project setup
+6. Application setup
+7. Continuous compliance setup
 
 # Repository Hierarchy
 To maintain organization and facilitate navigation, this repository is structured as follows:
