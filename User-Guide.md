@@ -33,6 +33,44 @@ For a detailed setup, refer to the [organization bootstrap module documentation]
 
 # Change Log
 
+
+## The difference between the Landing zone and Google Foundational scripts
+The Ollion GCP Landing Zone is based on a brilliantly written [example of terraform foundation](https://github.com/terraform-google-modules/terraform-example-foundation); in collaboration with our partners at Google the Ollion team has significantly extended and automated these artifacts as follows:
+
+**Automation**
+
+1. The foundation scripts have been updated with the latest version of services and terraform providers
+2. Dynamic guided workflow for seamless deployment
+3. [Golden image monitoring solution](https://github.com/cldcvr/gcp-lz-golden-imager) and packer pipeline for the golden image creation have been integrated in the Landing Zone
+4. Deployment failure notifications over slack for debug
+5. Custom labels to help with monitoring and reporting and to build and organise your compliance posture
+6. Resource labelling with the name of its creator to aid source lineage
+7. Automatic instantiation and build of the entire Landing Zone and its resources through wrapper scripts
+8. Automatic population of variables, there is no requirement for any direct input to terraform.tfvars which are centrally located and populated through guided user UI interactions
+9. The Landing Zone contains the add-on functionality for the creation of folders after the whole deployment process
+10. Centralisation of all modules under the modules folder
+11. Standardised networking script for calculating and populating your network subnets
+
+**Enhancements**
+
+1. The Landing Zone ships with a user-oriented user interface (UI) to simplify and guide the end user through the installation procedure.  In addition the UI has a basic built-in approval workflow that generates a compliance report tracing the approval of your deployment.
+2. Networking preventative controls protect the perimeter, enforcing the use of Cloud Armour and CDN modules with an OPA policy.
+3. Golden-Images are used for deployable packages with a log of their hardening to the relevant CIS benchmark.
+4. Additional Business Units (BU) are added through guided and auditable workflow with approvals and then piped to a seamless hands-off deployment process
+
+**Compliance and Security**
+
+1. The GCIFI LZ has an Anthos Config Controller (KCC) cluster template that can be used to establish continuous compliance
+2. There is a set of preventive compliance scripts that make the Landing Zone demonstrate compliance in part with [MAS TRM](https://www.mas.gov.sg/-/media/MAS/Regulations-and-Financial-Stability/Regulatory-and-Supervisory-Framework/Risk-Management/TRM-Guidelines-18-January-2021.pdf) and [ABS](https://abs.org.sg/docs/library/abs-cloud-computing-implementation-guide.pdf)*
+3. Multiple compliance and security checks in workflow files that you can investigate and add to your compliance reporting
+4. Integration with a terraform-validator to prevent the final user to deploy a non-compliant workloads
+5. Integration with Google’s Security Command Center (KCC) dashboard that allows an operator continuously monitor the Landing Zone compliance.
+6. The Landing Zone has a GitHub script that helps the final user to secure its repository
+
+*Our road map includes full pre-configured compliance to these and other standards, please get in touch for more details.
+
+## The differences between the Landing Zone v1 and the Landing Zone v2
+
 # Getting Started
 The installation part consists of seven stages:
 1. Bootstrap
