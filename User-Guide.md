@@ -174,14 +174,10 @@ That’s quite straightforward, you have to perform next steps:
 2. Add the user to the group_org_admins group to grant the user specific permissions to access the Landing Zone.
 
 ## How can I include a new preventive compliance control in the Landing Zone?
-Fork the Git-hub GCF-Template repository one time only.
-
-Create a new branch from the main branch which will be in template form
-
-Navigate to gcp-lz/rego/rules/tf/google, here you can find the folders of Google servicesgcp-lz
-
-
-
+1. Fork the Git-hub GCF-Template repository one time only.
+2. Create a new branch from the main branch which will be in template form
+3. Navigate to gcp-lz/rego/rules/tf/google, here you can find the folders of Google servicesgcp-lz
+```
 └── rego
     └── rules
         └── tf
@@ -198,24 +194,18 @@ Navigate to gcp-lz/rego/rules/tf/google, here you can find the folders of Google
                 │   └── encryption.rego
                 ├── secret_manager
                 │   └── replication_enabled.rego
- 
-
-For the creation of Rego policies of any other Google, you need to create a folder with the service name containing the rego files. For example: Create folder name with storage that contains rego policies for storage service.
-
-
-
+```
+4. For the creation of Rego policies of any other Google, you need to create a folder with the service name containing the rego files. For example: Create folder name with storage that contains rego policies for storage service.
+```
 └── storage
                     ├── bucket_encryption.rego
                     ├── no_public.rego
                     ├── uniform_access.rego
                     └── versioning.rego
- 
-
-Push the the code to bu_main branch, create a pull request and get it approved and merge the changes.
-
-Now the changes were being deployed over the Landing Zone.
-
-For adding more policies repeat step-2 to step-5.
+```
+5. Push the the code to bu_main branch, create a pull request and get it approved and merge the changes.
+6. Now the changes were being deployed over the Landing Zone.
+7. For adding more policies repeat step-2 to step-5.
 
 ## How can I include a new continuous compliance control in the Landing Zone?
 Any constraints that are to be installed into the KCC need to have its respective constraint template defined.
