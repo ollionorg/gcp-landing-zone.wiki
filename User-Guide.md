@@ -121,9 +121,144 @@ repo:
 # Operational Manual
 
 ## How can I modify different Landing Zone compartments?
+Follow the below steps to add the folder under any stage/level of the Landing Zone.
 
+1. Copy the below content and create the main.tf file.
+
+resource "google_folder" "department1" {
+  display_name = var.name
+  parent       = var.parent_folder
+}
+.- Copy the below content and create variables.tf file
+
+variable "name" {
+  description = "It contains the name of the folder"
+  type        = string
+  default     = "<value>"
+}
+
+variable "parent_folder" {
+  description = "Optional - for an organization with existing projects or for development/validation. It will place all the example foundation resources under the provided folder instead of the root organization. The value is the numeric folder ID. The folder must already exist."
+  type        = string
+  default     = "<value>"
+}
+
+3. Copy and create versions.tf file.
+
+terraform {
+  required_version = ">= 1.0.9"
+  required_providers {
+    google = {
+      source  = "hashicorp/google"
+      version = ">= 3.89.0"
+    }
+  }
+  provider_meta "google" {
+    module_name = "blueprints/terraform/terraform-example-foundation:bootstrap/v2.3.0"
+  }
+}
+
+4. Perform terraform plan and then terraform apply, soon you will notice that the folder was created under the organization/folder.
+
+**Argument Reference**
+
+The following arguments are supported:
+* display_name - (Required) The folder’s display name. A folder’s display name must be unique amongst its siblings, e.g. no two folders with the same parent can share the same display name. The display name must start and end with a letter or digit, may contain letters, digits, spaces, hyphens, and underscores, and can be no longer than 30 characters.
+* parent - (Required) The resource name of the parent Folder or Organization. Must be of the form folders/{folder_id} or organizations/{org_id}.
 
 ## How can I deploy my workload into the Landing Zone?
+That’s quite straightforward, you have to perform next steps:  
+1. Create a user under the GCP-IAM console
+2. Add the user to the group_org_admins group to grant the user specific permissions to access the Landing Zone.
+
+## How can I include a new preventive compliance control in the Landing Zone?
+Fork the Git-hub GCF-Template repository one time only.
+
+Create a new branch from the main branch which will be in template form
+
+Navigate to gcp-lz/rego/rules/tf/google, here you can find the folders of Google servicesgcp-lz
+
+
+
+└── rego
+    └── rules
+        └── tf
+            └── google
+                ├── bigquery
+                │   ├── dataset_encryption.rego
+                │   └── no_public_access.rego
+                ├── googleworkspace
+                │   └── user_password_encrpytion.rego
+                ├── kms
+                │   ├── key_rotation.rego
+                │   └── key_versioning.rego
+                ├── pubsub
+                │   └── encryption.rego
+                ├── secret_manager
+                │   └── replication_enabled.rego
+ 
+
+For the creation of Rego policies of any other Google, you need to create a folder with the service name containing the rego files. For example: Create folder name with storage that contains rego policies for storage service.
+
+
+
+└── storage
+                    ├── bucket_encryption.rego
+                    ├── no_public.rego
+                    ├── uniform_access.rego
+                    └── versioning.rego
+ 
+
+Push the the code to bu_main branch, create a pull request and get it approved and merge the changes.
+
+Now the changes were being deployed over the Landing Zone.
+
+For adding more policies repeat step-2 to step-5.
+
+## How can I include a new continuous compliance control in the Landing Zone?
+Any constraints that are to be installed into the KCC need to have its respective constraint template defined.
+
+* Create the constraint template and add to the templates directory under kcc/kcc-policies 
+git add kcc/kcc-policies/templates
+git commit -m "Adding custom constraint template"
+git push origin temp-branch
+Raise a PR to merge into the sync-branch
+The script that installs KCC will apply the manifests and have the constraint template defined inside the cluster.
+
+* To add the custom constraint, add the constraint manifest under the kcc/kcc-polices/constraints folder and push it to the sync-branch configured in the config sync. The config sync will fetch the latest update and apply the constraint manifest to KCC.
+
+git add kcc/kcc-policies/constraints
+git commit -m "Add custom constraints"
+git push origin temp-branch
+Raise a PR to merge into the sync-branch
+Files and folder hierarchy in repository
+
+Root (gcp-lz)
+  kcc
+    kcc-policies
+      constraints (sub folders - sample GCP services listed)
+        <BigQuery>
+			gcp_bigquery_access_control.yaml
+			gcp_bigquery_encryption.yaml
+        <PubSub>
+          templates (sub folders - sample GCP services listed)
+        <CloudStorage>
+        <CloudSQL>
+
+There are below folder types are available for the consumption:
+* constraints-examples - folder that contains sample constraints
+* templates - folder that contains constraint templates
+* constraints - folder that contains custom constraints
+
+If end users want to write new constraints for any template that has already been created and applied: 
+1. Write the new constraint .yaml file 
+2. Place the file in the appropriate service folder in the constraints folder. If there isn’t an appropriate service folder, create one
+3. Create a PR and get it approved to merge into the main branch
+
+If end users want to write a new constraint template from scratch: 
+1. Write the new constraint template .yaml file 
+2. Place the file in the appropriate service folder in the templates folder. If there isn’t an appropriate service folder, create one
+3. Create a PR and get it approved to merge into the main branch
 
 # FAQ
 
