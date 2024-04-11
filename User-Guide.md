@@ -208,23 +208,27 @@ That’s quite straightforward, you have to perform next steps:
 7. For adding more policies repeat step-2 to step-5.
 
 ## How can I include a new continuous compliance control in the Landing Zone?
-Any constraints that are to be installed into the KCC need to have its respective constraint template defined.
-
-* Create the constraint template and add to the templates directory under kcc/kcc-policies 
+* Any constraints that are to be installed into the KCC need to have its respective constraint template defined.
+* Create the constraint template and add to the templates directory under kcc/kcc-policies
+``` 
 git add kcc/kcc-policies/templates
 git commit -m "Adding custom constraint template"
 git push origin temp-branch
 Raise a PR to merge into the sync-branch
+```
+
 The script that installs KCC will apply the manifests and have the constraint template defined inside the cluster.
 
 * To add the custom constraint, add the constraint manifest under the kcc/kcc-polices/constraints folder and push it to the sync-branch configured in the config sync. The config sync will fetch the latest update and apply the constraint manifest to KCC.
-
+```
 git add kcc/kcc-policies/constraints
 git commit -m "Add custom constraints"
 git push origin temp-branch
 Raise a PR to merge into the sync-branch
-Files and folder hierarchy in repository
+```
 
+_Files and folder hierarchy in repository_
+```
 Root (gcp-lz)
   kcc
     kcc-policies
@@ -236,7 +240,7 @@ Root (gcp-lz)
           templates (sub folders - sample GCP services listed)
         <CloudStorage>
         <CloudSQL>
-
+```
 There are below folder types are available for the consumption:
 * constraints-examples - folder that contains sample constraints
 * templates - folder that contains constraint templates
