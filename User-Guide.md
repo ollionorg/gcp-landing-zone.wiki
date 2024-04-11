@@ -70,6 +70,17 @@ The Ollion GCP Landing Zone is based on a brilliantly written [example of terraf
 *Our road map includes full pre-configured compliance to these and other standards, please get in touch for more details.
 
 ## The differences between the Landing Zone v1 and the Landing Zone v2
+The second version of the landing zone is built with the principal of segregation of duties in mind. The landing zone version 2 has plenty of logical compartments such as:
+1. Application workload
+2. High Trust Interconnect
+3. No Trust Interconnect
+4. Network Hub
+5. Security Posture
+6. Billing
+7. Audit 
+8. etc
+
+The access to a compartment is controlled by a separate RBAC group to ensure that only authorized individuals can access the compartment.
 
 # Getting Started
 The installation part consists of seven stages:
