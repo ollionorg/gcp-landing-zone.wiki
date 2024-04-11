@@ -124,13 +124,14 @@ repo:
 Follow the below steps to add the folder under any stage/level of the Landing Zone.
 
 1. Copy the below content and create the main.tf file.
-
+```
 resource "google_folder" "department1" {
   display_name = var.name
   parent       = var.parent_folder
 }
+```
 .- Copy the below content and create variables.tf file
-
+```
 variable "name" {
   description = "It contains the name of the folder"
   type        = string
@@ -142,9 +143,10 @@ variable "parent_folder" {
   type        = string
   default     = "<value>"
 }
+```
 
 3. Copy and create versions.tf file.
-
+```
 terraform {
   required_version = ">= 1.0.9"
   required_providers {
@@ -157,7 +159,7 @@ terraform {
     module_name = "blueprints/terraform/terraform-example-foundation:bootstrap/v2.3.0"
   }
 }
-
+```
 4. Perform terraform plan and then terraform apply, soon you will notice that the folder was created under the organization/folder.
 
 **Argument Reference**
