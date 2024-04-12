@@ -130,7 +130,7 @@ resource "google_folder" "department1" {
   parent       = var.parent_folder
 }
 ```
-.- Copy the below content and create variables.tf file
+2. Copy the below content and create variables.tf file
 ```
 variable "name" {
   description = "It contains the name of the folder"
