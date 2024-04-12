@@ -60,7 +60,7 @@ The Ollion GCP Landing Zone is based on a brilliantly written [example of terraf
 
 **Compliance and Security**
 
-1. The GCIFI LZ has an Anthos Config Controller (KCC) cluster template that can be used to establish continuous compliance
+1. The GCP landing zone has an Anthos Config Controller (KCC) cluster template that can be used to establish continuous compliance
 2. There is a set of preventive compliance scripts that make the Landing Zone demonstrate compliance in part with [MAS TRM](https://www.mas.gov.sg/-/media/MAS/Regulations-and-Financial-Stability/Regulatory-and-Supervisory-Framework/Risk-Management/TRM-Guidelines-18-January-2021.pdf) and [ABS](https://abs.org.sg/docs/library/abs-cloud-computing-implementation-guide.pdf)*
 3. Multiple compliance and security checks in workflow files that you can investigate and add to your compliance reporting
 4. Integration with a terraform-validator to prevent the final user to deploy a non-compliant workloads
